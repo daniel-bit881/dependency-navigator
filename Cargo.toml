@@ -1,0 +1,10 @@
+[package]
+name = "dependency-navigator"
+description = "A command-line tool for analyzing and visualizing complex dependency graphs in software projects."
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+petgraph = "0.6.2"
+reqwest = "0.11.11"
+dot = "0.1.3"
