@@ -1,9 +1,7 @@
-# Dependency Navigator
-A command-line tool for analyzing and visualizing complex dependency graphs in software projects.
+# dependency-navigator
 
-## Installation
-To install dependencies, run `cargo build`.
+A command-line tool for analyzing and visualizing complex dependency graphs in software projects
 
-## Usage
-Run the app with `cargo run -- [command]`.
-For example: `cargo run -- --help`.
+## Updates
+
+Commit 2
