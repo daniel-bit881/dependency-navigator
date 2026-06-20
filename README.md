@@ -4,4 +4,4 @@ A command-line tool for analyzing and visualizing complex dependency graphs in s
 
 ## Updates
 
-Commit 2
+Commit 3
